@@ -1,0 +1,67 @@
+{
+  "book_id": "modernist-american-confessional-technological-anxiety",
+  "title": "The Patient Work of the Sieve",
+  "tagline": "In a world of constant connection, one woman listens to the silence within, confronting the phantom vibrations of a life mediated by screens.",
+  "target_words": 63997,
+  "actual_words": 63997,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "Technological Alienation",
+    "The Search for Authentic Self",
+    "Modern Anxiety and Overload",
+    "The Haunting of Memory and Data"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "A Seizure in the Palm",
+      "words": 6399
+    },
+    {
+      "ch": 2,
+      "title": "The Hum as Carrier Wave",
+      "words": 6399
+    },
+    {
+      "ch": 3,
+      "title": "A Digital Séance",
+      "words": 6399
+    },
+    {
+      "ch": 4,
+      "title": "Syntax Error in the Affect",
+      "words": 6399
+    },
+    {
+      "ch": 5,
+      "title": "The Museum of Our Night",
+      "words": 6399
+    },
+    {
+      "ch": 6,
+      "title": "The Idiot Eye on the Dash",
+      "words": 6399
+    },
+    {
+      "ch": 7,
+      "title": "Listening to the Silence",
+      "words": 6399
+    },
+    {
+      "ch": 8,
+      "title": "The Costume of the Cured",
+      "words": 6399
+    },
+    {
+      "ch": 9,
+      "title": "The Phantom Vibration",
+      "words": 6399
+    },
+    {
+      "ch": 10,
+      "title": "The Patient Work of the Sieve",
+      "words": 6399
+    }
+  ]
+}
